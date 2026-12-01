@@ -222,15 +222,6 @@
       "desc": "Proposed As-built Gazebo in Rear Yard,  As-Built Carport in Front Yard, and as-Built House Decorative Elevation Changes"
     },
     {
-      "num": "10",
-      "street": "ZAHARIAS",
-      "type": "CRT",
-      "dir": "",
-      "permit": "23 196087 HVA",
-      "status": "Inspection",
-      "desc": "HVAC -  INTERIOR WALL REMOVALS ON MAIN FLOOR, HEIGHT INCREASE OF REAR MAIN FLOOR WINDOW, MUDROOM DOOR SHIFT ON MAIN FLOOR, BASEMENT INTERIOR WALL REMOVALS"
-    },
-    {
       "num": "94",
       "street": "ZAPH",
       "type": "AVE",
@@ -238,6 +229,15 @@
       "permit": "26 150725 BLD",
       "status": "Permit Issued",
       "desc": "Proposal to legalize an already finished basement as per OBC in order to register the basement as a second dwelling unit."
+    },
+    {
+      "num": "10",
+      "street": "ZAHARIAS",
+      "type": "CRT",
+      "dir": "",
+      "permit": "23 196087 HVA",
+      "status": "Inspection",
+      "desc": "HVAC -  INTERIOR WALL REMOVALS ON MAIN FLOOR, HEIGHT INCREASE OF REAR MAIN FLOOR WINDOW, MUDROOM DOOR SHIFT ON MAIN FLOOR, BASEMENT INTERIOR WALL REMOVALS"
     },
     {
       "num": "105",
@@ -1002,6 +1002,51 @@
       "dir": "",
       "unit": "",
       "city": "ORANGEVILLE",
+      "province": "ON",
+      "postal": "",
+      "fileNumber": "",
+      "applicationType": "",
+      "documentType": "",
+      "orderDate": "",
+      "documentUrl": ""
+    },
+    {
+      "num": "34",
+      "street": "ZELDA",
+      "type": "RD",
+      "dir": "",
+      "unit": "",
+      "city": "BRAMPTON",
+      "province": "ON",
+      "postal": "",
+      "fileNumber": "",
+      "applicationType": "",
+      "documentType": "",
+      "orderDate": "",
+      "documentUrl": ""
+    },
+    {
+      "num": "1125",
+      "street": "ZIRCON MANOR",
+      "type": "",
+      "dir": "",
+      "unit": "",
+      "city": "PICKERING",
+      "province": "ON",
+      "postal": "",
+      "fileNumber": "",
+      "applicationType": "",
+      "documentType": "",
+      "orderDate": "",
+      "documentUrl": ""
+    },
+    {
+      "num": "5",
+      "street": "ZAPPACOSTA",
+      "type": "DR",
+      "dir": "",
+      "unit": "",
+      "city": "NORTH YORK",
       "province": "ON",
       "postal": "",
       "fileNumber": "",
