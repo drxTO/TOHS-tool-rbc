@@ -6,6 +6,15 @@
   ],
   "abp": [
     {
+      "num": "105",
+      "street": "ZAPH",
+      "type": "AVE",
+      "dir": "",
+      "permit": "23 113202 BLD",
+      "status": "Inspection",
+      "desc": "Proposed construction of new 2-storey sfd (369.55m2) with finished basement (156.35m2) & walk-out, integral 2-car garage, with front porch, rear deck, and two 2nd-storey balconys."
+    },
+    {
       "num": "11",
       "street": "ZAMBRI",
       "type": "WALK",
@@ -49,15 +58,6 @@
       "permit": "21 246581 HVA",
       "status": "Revision Issued",
       "desc": "Rev 01: As built revision HVAC - Proposal to construct first floor rear addition and second storey addition to existing Single Family dwelling, work to also include basement walkout and new rear deck"
-    },
-    {
-      "num": "105",
-      "street": "ZAPH",
-      "type": "AVE",
-      "dir": "",
-      "permit": "23 113202 BLD",
-      "status": "Inspection",
-      "desc": "Proposed construction of new 2-storey sfd (369.55m2) with finished basement (156.35m2) & walk-out, integral 2-car garage, with front porch, rear deck, and two 2nd-storey balconys."
     },
     {
       "num": "42",
@@ -427,6 +427,15 @@
       "type": "ST",
       "dir": "",
       "postal": "M8Z",
+      "unit": "3304",
+      "reg": "STR-2511-GJSHPS"
+    },
+    {
+      "num": "36",
+      "street": "ZORRA",
+      "type": "ST",
+      "dir": "",
+      "postal": "M8Z",
       "unit": "1410",
       "reg": "STR-2310-FYTKVR"
     },
@@ -510,15 +519,6 @@
       "postal": "M8Z",
       "unit": "2007",
       "reg": "STR-2511-GBLHPR"
-    },
-    {
-      "num": "36",
-      "street": "ZORRA",
-      "type": "ST",
-      "dir": "",
-      "postal": "M8Z",
-      "unit": "3304",
-      "reg": "STR-2511-GJSHPS"
     },
     {
       "num": "36",
