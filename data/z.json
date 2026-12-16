@@ -463,8 +463,8 @@
       "type": "ST",
       "dir": "",
       "postal": "M8Z",
-      "unit": "109",
-      "reg": "STR-2511-FLMPPP"
+      "unit": "2001",
+      "reg": "STR-2409-HWZBPY"
     },
     {
       "num": "36",
@@ -472,8 +472,8 @@
       "type": "ST",
       "dir": "",
       "postal": "M8Z",
-      "unit": "2001",
-      "reg": "STR-2409-HWZBPY"
+      "unit": "613",
+      "reg": "STR-2605-GMRLBT"
     },
     {
       "num": "36",
@@ -510,6 +510,15 @@
       "postal": "M8Z",
       "unit": "114",
       "reg": "STR-2510-HSKBPY"
+    },
+    {
+      "num": "36",
+      "street": "ZORRA",
+      "type": "ST",
+      "dir": "",
+      "postal": "M8Z",
+      "unit": "109",
+      "reg": "STR-2511-FLMPPP"
     },
     {
       "num": "36",
@@ -654,15 +663,6 @@
       "postal": "M8Z",
       "unit": "3303",
       "reg": "STR-2605-GPWFBT"
-    },
-    {
-      "num": "36",
-      "street": "ZORRA",
-      "type": "ST",
-      "dir": "",
-      "postal": "M8Z",
-      "unit": "613",
-      "reg": "STR-2605-GMRLBT"
     },
     {
       "num": "99",
