@@ -195,15 +195,6 @@
       "desc": "Plumbing  - Proposal to construct a new 35 storey residential condominium building (plus 2 stories of mechanical penthouse) complete with 459 dwelling units atop a 5 level below grade parking facility. rev. 01: Mechanical drawings describing revisions to the Pool drainage,reflecting amendments to satisfy the City Plumbing Inspector request"
     },
     {
-      "num": "11",
-      "street": "ZAHARIAS",
-      "type": "CRT",
-      "dir": "",
-      "permit": "26 196556 BLD",
-      "status": "Examiner's Notice Sent",
-      "desc": "Proposed As-built Gazebo in Rear Yard,  As-Built Carport in Front Yard, and as-Built House Decorative Elevation Changes"
-    },
-    {
       "num": "39",
       "street": "ZENITH",
       "type": "DR",
@@ -211,6 +202,15 @@
       "permit": "19 149046 HVA",
       "status": "Inspection",
       "desc": "HVAC - Proposal to construct a second storey addition and interior alterations to existing one storey single family dwelling."
+    },
+    {
+      "num": "11",
+      "street": "ZAHARIAS",
+      "type": "CRT",
+      "dir": "",
+      "permit": "26 196556 BLD",
+      "status": "Examiner's Notice Sent",
+      "desc": "Proposed As-built Gazebo in Rear Yard,  As-Built Carport in Front Yard, and as-Built House Decorative Elevation Changes"
     },
     {
       "num": "94",
@@ -258,15 +258,6 @@
       "desc": "INTERIOR WALL REMOVALS ON MAIN FLOOR, HEIGHT INCREASE OF REAR MAIN FLOOR WINDOW, MUDROOM DOOR SHIFT ON MAIN FLOOR, BASEMENT INTERIOR WALL REMOVALS"
     },
     {
-      "num": "42",
-      "street": "ZENITH",
-      "type": "DR",
-      "dir": "",
-      "permit": "23 227081 PLB",
-      "status": "Inspection",
-      "desc": "Plumbing - Proposal for interior alterations, finish basement and second floor addition"
-    },
-    {
       "num": "137",
       "street": "ZAPH",
       "type": "AVE",
@@ -274,6 +265,15 @@
       "permit": "26 260713 PLB",
       "status": "Pending Parent Folder Review",
       "desc": "Plumbing -  Proposal to convert basement into a second dwelling unit."
+    },
+    {
+      "num": "42",
+      "street": "ZENITH",
+      "type": "DR",
+      "dir": "",
+      "permit": "23 227081 PLB",
+      "status": "Inspection",
+      "desc": "Plumbing - Proposal for interior alterations, finish basement and second floor addition"
     },
     {
       "num": "140",
@@ -294,15 +294,6 @@
       "desc": "Construct an attached carport at the side of the dwelling and a new wood deck in the rear yard"
     },
     {
-      "num": "30",
-      "street": "ZORRA",
-      "type": "ST",
-      "dir": "",
-      "permit": "20 171510 STS",
-      "status": "Inspection",
-      "desc": "Drain - Proposal to construct a new 35 storey residential condominium building (plus 2 stories of mechanical penthouse) complete with 459 dwelling units atop a 5 level below grade parking facility."
-    },
-    {
       "num": "104",
       "street": "ZAPH",
       "type": "AVE",
@@ -310,6 +301,15 @@
       "permit": "24 120983 BLD",
       "status": "Inspection",
       "desc": "Proposal for below grade entrance"
+    },
+    {
+      "num": "30",
+      "street": "ZORRA",
+      "type": "ST",
+      "dir": "",
+      "permit": "20 171510 STS",
+      "status": "Inspection",
+      "desc": "Drain - Proposal to construct a new 35 storey residential condominium building (plus 2 stories of mechanical penthouse) complete with 459 dwelling units atop a 5 level below grade parking facility."
     },
     {
       "num": "10",
@@ -366,6 +366,15 @@
       "desc": "HVAC - Proposed construction of new 2-storey sfd (369.55m2) with finished basement (156.35m2) & walk-out, integral 2-car garage, with front porch, rear deck, and two 2nd-storey balconys."
     },
     {
+      "num": "42",
+      "street": "ZENITH",
+      "type": "DR",
+      "dir": "",
+      "permit": "23 227081 HVA",
+      "status": "Inspection",
+      "desc": "HVAC - Proposal for interior alterations, finish basement and second floor addition"
+    },
+    {
       "num": "30",
       "street": "ZORRA",
       "type": "ST",
@@ -382,15 +391,6 @@
       "permit": "13 169001 DRN",
       "status": "Inspection",
       "desc": "Drain - Phase II - Proposal to construct two 24 storey apartment building towers with 3 storey connection podium and four (4) levels of underground parking garagewith total of 520 dwelling units (Tower A-228 units, Tower B-292 units) and indoor amenity area."
-    },
-    {
-      "num": "42",
-      "street": "ZENITH",
-      "type": "DR",
-      "dir": "",
-      "permit": "23 227081 HVA",
-      "status": "Inspection",
-      "desc": "HVAC - Proposal for interior alterations, finish basement and second floor addition"
     },
     {
       "num": "10",
